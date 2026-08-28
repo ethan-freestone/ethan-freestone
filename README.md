@@ -21,6 +21,7 @@ Full-stack software engineer and technical lead based in Sheffield, UK. I focus 
 - **[Personal Portfolio](https://portfolio.efreestone.co.uk)** – Interactive portfolio built with TanStack Start, React, and Tailwind CSS -- See the projects listed below and more.
 
 - **[stripes-kint-components](https://www.npmjs.com/package/@k-int/stripes-kint-components)** – Frontend UI components for FOLIO platform development.
+- **[PushKB](https://gitlab.com/knowledge-integration/libraries/pushkb)** - A headless micronaut microservice designed to harvest from a source and push to a destination, namely GOKB -> FOLIO
 - **[HalfwayUI](https://gitlab.com/knowledge-integration/libraries/lib-halfway-ui)** – A headless UI component library focused on accessibility and flexibility.
 
 ---
