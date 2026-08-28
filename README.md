@@ -1,16 +1,31 @@
-## Hi there 👋
+# Ethan Freestone | Senior full stack developer
 
-<!--
-**ethan-freestone/ethan-freestone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack software engineer and technical lead based in Sheffield, UK. I focus on building accessible frontend component systems, web applications, and robust backend services.
 
-Here are some ideas to get you started:
+🌐 **Portfolio:** [portfolio.efreestone.co.uk](https://portfolio.efreestone.co.uk)  
+🏛️ **Legacy Work Account:** [@EthanFreestone](https://github.com/EthanFreestone)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Ecosystem
+
+- **Languages:** TypeScript, JavaScript, Java, HTML/CSS, Bash
+- **Frontend & UI:** React, Vue / Nuxt, TanStack Start, Tailwind CSS
+- **Backend & Java:** Spring Boot, Micronaut, Grails, Node.js, REST APIs
+- **Tooling & Infrastructure:** Docker, Git, Ubuntu Linux, Caddy
+
+---
+
+### 🚀 Projects & Open Source
+
+- **[stripes-kint-components](https://www.npmjs.com)** – Frontend UI components for FOLIO platform integration.
+- **HalfwayUI** – A headless UI component library focused on accessibility and flexibility.
+- **[Personal Portfolio](https://portfolio.efreestone.co.uk)** – Interactive portfolio built with TanStack Start, React, and Tailwind CSS.
+
+---
+
+### ⚡ Beyond Code
+
+- ⚽ Supporting West Ham United & playing weekly football
+- 🎲 Board games & indie gaming (Steam Deck, PS5)
+- 🐈 Co-existing with two cats, Tsuki & Indi (Cat pics available upon request)
