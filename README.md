@@ -7,7 +7,7 @@ Full-stack software engineer and technical lead based in Sheffield, UK. I focus 
 
 ---
 
-### 🛠️ Tech Stack & Ecosystem
+### Tech Stack & Ecosystem
 
 - **Languages:** TypeScript, JavaScript, Java, HTML/CSS, Bash
 - **Frontend & UI:** React, Vue / Nuxt, TanStack Start, Tailwind CSS
@@ -16,15 +16,16 @@ Full-stack software engineer and technical lead based in Sheffield, UK. I focus 
 
 ---
 
-### 🚀 Projects & Open Source
+### Projects & Open Source
 
-- **[stripes-kint-components](https://www.npmjs.com)** – Frontend UI components for FOLIO platform integration.
-- **HalfwayUI** – A headless UI component library focused on accessibility and flexibility.
-- **[Personal Portfolio](https://portfolio.efreestone.co.uk)** – Interactive portfolio built with TanStack Start, React, and Tailwind CSS.
+- **[Personal Portfolio](https://portfolio.efreestone.co.uk)** – Interactive portfolio built with TanStack Start, React, and Tailwind CSS -- See the projects listed below and more.
+
+- **[stripes-kint-components](https://www.npmjs.com/package/@k-int/stripes-kint-components)** – Frontend UI components for FOLIO platform development.
+- **[HalfwayUI](https://gitlab.com/knowledge-integration/libraries/lib-halfway-ui)** – A headless UI component library focused on accessibility and flexibility.
 
 ---
 
-### ⚡ Beyond Code
+### Me
 
 - ⚽ Supporting West Ham United & playing weekly football
 - 🎲 Board games & indie gaming (Steam Deck, PS5)
