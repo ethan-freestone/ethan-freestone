@@ -23,6 +23,7 @@ Full-stack software engineer and technical lead based in Sheffield, UK. I focus 
 - **[stripes-kint-components](https://www.npmjs.com/package/@k-int/stripes-kint-components)** – Frontend UI components for FOLIO platform development.
 - **[PushKB](https://gitlab.com/knowledge-integration/libraries/pushkb)** - A headless micronaut microservice designed to harvest from a source and push to a destination, namely GOKB -> FOLIO
 - **[HalfwayUI](https://gitlab.com/knowledge-integration/libraries/lib-halfway-ui)** – A headless UI component library focused on accessibility and flexibility.
+- **...and much more, see the portfolio for a more up-to-date and in-depth look**
 
 ---
 
